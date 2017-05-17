@@ -21,9 +21,9 @@
 	
 	11. As an App-User i want to be able to book a taxi as a handicapped person, so that the taxi driver knows, that i need help getting to or in the taxi, in order to that the company knows that it maybe will take longer to serve this customer.
 	
-	12. As an App-User I want to be able to see a list of my previous taxi orders, so that I ???????
+	12. As an App-User I want to be able to see a list of my previous taxi orders, so that I better determine how long it will approximately take.
 	
-	13. As an App-User I want to be able to cancel my taxi order via the App, if i ordered it by a mistake
+	13. As an App-User I want to be able to cancel my taxi order via the App, if i ordered it by a mistake.
 	
 ### **Dispatcher:**
 	14. As a Dispatcher I want to see a list of all the available taxis and their locations, so that I can decide which customer gets which taxi.
@@ -36,10 +36,10 @@
 	
 	18. As a Dispatcher I want to be able to set a timeframe in which it is possible to order a shared taxi, so that I don't have to do it manually.
 	
-	19. As a Dispatcher I want to be able to see the reliability of the customer, so that I can prioritize more reliable customers
+	19. As a Dispatcher I want to be able to see the reliability of the customer, so that I can prioritize more reliable customers.
 	
 ### **Admin:**
-	20. As a admin i want to be able to add taxis to the list, in order to have the number of taxis from the company up to date
+	20. As a admin i want to be able to add taxis to the list, in order to have the number of taxis from the company up to date.
 	
 	21. As an admin I want to be able do update taxis, so that they are always up to date.
 	
