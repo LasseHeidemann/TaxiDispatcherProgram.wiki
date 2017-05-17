@@ -1,0 +1,1 @@
+For this project we want to create two things. First is an simple application, which is used by customers for ordering a taxi. For the second we want to create a functional dispatcher program, where the employee of the taxi company matches the customers orders from the application to the available taxis. 
