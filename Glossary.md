@@ -16,4 +16,4 @@
 
 **Customer Reliability**: Seen by the Dispatcher when a customer orders a taxi. It is determined by a simple algorithm (3+ cancels in last 10 orders = unreliable, 1/2 = normal, 0 = reliable (algorithm is possibly subject to change)). The Dispatcher is then free to prioritize a more reliable customer.
 
-Payment: Only cash, no cashless payment.
+**Payment**: Only cash, no cashless payment.
